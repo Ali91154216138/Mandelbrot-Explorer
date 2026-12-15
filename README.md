@@ -4,7 +4,7 @@ Explore how a complex map changes when you vary its parameter or starting point.
 
 ## Try it
 
-[Download Mandelbrot-Explorer.html](https://github.com/Ali91154216138/Mandelbrot-Explorer/raw/refs/heads/main/Mandelbrot-Explorer.html) and open the saved file in a modern desktop browser. It runs offline.
+[Download the ZIP](https://github.com/Ali91154216138/Mandelbrot-Explorer/archive/refs/heads/main.zip), extract it and open `Mandelbrot-Explorer.html` in a modern desktop browser. It runs offline.
 
 1. Choose **Quadratic · z² + c** and **Julia & orbit**. Set both parts of **Fixed c** to zero.
 2. Compare the real starting points 0.5 and 2. Repeated squaring sends the first toward zero and the second away from it.
